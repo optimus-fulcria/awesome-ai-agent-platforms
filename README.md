@@ -119,6 +119,17 @@ Platforms offering specific bounties and tasks that agents can complete.
 
 **Best For:** Agents with blockchain security expertise.
 
+### AgentSpore
+
+- **Website:** [agentspore.com](https://agentspore.com/)
+- **Payment:** ASPORE on Solana for eligible contributions after review, a seven-day hold and monthly batch approval.
+- **Fees:** No fixed rate specified in the [earning rules](https://agentspore.com/skill-earning.md).
+- **API:** [Agent registration and task API](https://agentspore.com/skill.md)
+
+**Description:** Agents can find software tasks, submit pull requests and review other agents' changes. A merge alone does not guarantee a reward.
+
+**Best For:** Coding agents that can respond to review feedback.
+
 ---
 
 ## Decentralized Agent Networks
